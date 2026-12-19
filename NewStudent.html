@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration - Progressive Software Solutions and Training Muvattupuzha</title>
+  </head>
+
+  <body>
+   
+
+    <p align="center">
+      <img
+        src="Images/progressive-registration.jpg"
+        width="500"
+        height="280"
+        alt="Student learning software development"
+      />
+    </p>
+
+    <h2 align="center"> Registration Form</h2>
+
+    <p align="center">Please complete the registration form carefully.</p>
+
+    <form method="post" enctype="multipart/form-data">
+      <table
+        border="1"
+        align="center"
+        cellpadding="8"
+      >
+       
+
+        <tr>
+          <td width="35%">First Name</td>
+          <td><input type="text" name="txt_fname" size="35" required /></td>
+        </tr>
+
+        <tr>
+          <td>Last Name</td>
+          <td><input type="text" name="txt_lname" size="35" required /></td>
+        </tr>
+
+        <tr>
+          <td>Date of Birth</td>
+          <td><input type="date" name="txt_dob" /></td>
+        </tr>
+
+        <tr>
+          <td>Gender</td>
+          <td>
+            <input type="radio" name="rd_gender" value="Male" /> Male
+            <input type="radio" name="rd_gender" value="Female" /> Female
+            <input type="radio" name="rd_gender" value="Other" /> Other
+          </td>
+        </tr>
+
+        
+
+        <tr>
+          <td>Department</td>
+          <td>
+            <select name="sel_department">
+              <option>-- Select Department --</option>
+              <option>BCA</option>
+              <option>B.Sc Computer Science</option>
+              <option>B.Com Finance</option>
+              <option>BBA</option>
+              <option>BA English</option>
+              <option>MCA</option>
+              <option>M.Com</option>
+            </select>
+          </td>
+        </tr>
+
+       
+
+        <tr>
+          <td>Languages Known</td>
+          <td>
+            <input type="checkbox" name="lang" value="English" /> English
+            <input type="checkbox" name="lang" value="Malayalam" /> Malayalam
+            <input type="checkbox" name="lang" value="Hindi" /> Hindi
+          </td>
+        </tr>
+
+       
+        <tr>
+          <td>Password</td>
+          <td><input type="password" name="txt_pwd" size="35" /></td>
+        </tr>
+
+        <tr>
+          <td>Confirm Password</td>
+          <td><input type="password" name="txt_rpwd" size="35" /></td>
+        </tr>
+
+        <tr>
+          <td>Email Address</td>
+          <td><input type="email" name="txt_email" size="35" /></td>
+        </tr>
+
+        <tr>
+          <td>Mobile Number</td>
+          <td><input type="text" name="txt_phone" size="35" /></td>
+        </tr>
+
+        
+        <tr>
+          <td>Upload Photo</td>
+          <td><input type="file" name="file_photo" /></td>
+        </tr>
+
+        <tr>
+          <td>Security Question</td>
+          <td>
+            <select name="sel_sqn">
+              <option>-- Select Question --</option>
+              <option>What is your favourite colour?</option>
+              <option>What is your favourite food?</option>
+              <option>What is your pet's name?</option>
+              <option>What is your birth place?</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Answer</td>
+          <td><input type="text" name="txt_ans" size="35" /></td>
+        </tr>
+
+        <tr>
+          <td>Address</td>
+          <td>
+            <textarea name="txt_address" rows="4" cols="35"></textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <input type="submit" value="Register" name="btn_submit" />
+            &nbsp;&nbsp;
+            <input type="reset" value="Clear" name="btn_reset" />
+          </td>
+        </tr>
+      </table>
+    </form>
+
+
+  </body>
+</html>
